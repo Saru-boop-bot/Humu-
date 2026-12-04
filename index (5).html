@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>হুমুর জন্য চিঠি</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:linear-gradient(135deg,#2b1b3d,#7a4a6b,#e8a87c);font-family:'Hind Siliguri',sans-serif;color:#3b2a2a}
+main{width:100%;max-width:520px;text-align:center}
+button{font:600 18px 'Hind Siliguri',sans-serif;background:#fff6e9;color:#7a3b4f;border:0;border-radius:40px;padding:16px 32px;cursor:pointer;box-shadow:0 10px 30px #0004}
+article{display:none;text-align:left;background:#fff9ef;border-radius:18px;padding:32px 24px;line-height:1.8;box-shadow:0 20px 50px #0006;animation:up .8s ease}
+article.open{display:block}
+article p{margin-bottom:14px}
+h1{font-size:24px;color:#a2465f;margin-bottom:16px}
+.tea{font-size:48px;text-align:center}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+body{background:radial-gradient(circle at 50% 0%,#33306b,#14122e 55%,#07060f) fixed;overflow-x:hidden}
+main,#cover{position:relative;z-index:1}
+#cover{color:#fff6e9}
+.moon{width:76px;height:76px;margin:0 auto 24px;border-radius:50%;box-shadow:-18px 12px 0 0 #ffe7a8;transform:translate(14px,-8px);filter:drop-shadow(0 0 14px #ffd97a)}
+#cover h2{font-size:42px;color:#ffd9a0;text-shadow:0 0 20px #ffb86c88}
+#cover p{opacity:.85;font-size:18px;margin:4px 0 32px}
+.env{width:220px;height:140px;margin:0 auto 36px;position:relative;background:#f6dfc0;border-radius:10px;box-shadow:0 20px 45px #0008,0 0 40px #ffb86c44;animation:float 3s ease-in-out infinite}
+.env:before{content:"";position:absolute;inset:0;background:#e9c79d;clip-path:polygon(0 0,100% 0,50% 62%);border-radius:10px}
+.env span{position:absolute;left:50%;top:62%;transform:translate(-50%,-50%);font-size:38px}
+#btn{background:linear-gradient(90deg,#ff8fab,#ffc36b);color:#2b1633}
+.star{position:fixed;color:#fff;pointer-events:none;animation:blink 2.4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes blink{50%{opacity:.15}}
+.pg{display:none;color:#fff6e9;animation:up .8s ease}
+.pg.open{display:block}
+.pg h2{font-size:32px;color:#ffd9a0;margin-bottom:24px}
+.card{background:#ffffff1a;border:1px solid #ffffff33;border-radius:16px;padding:18px;margin-bottom:14px;font-size:18px}
+.next,#again{margin-top:18px;background:linear-gradient(90deg,#ff8fab,#ffc36b);color:#2b1633}
+article .next{display:block;margin:18px auto 0}
+.big{font-size:80px;animation:float 3s ease-in-out infinite}
+</style>
+</head>
+<body>
+<main>
+<section id="cover">
+<div class="moon"></div>
+<h2>হুমু ✨</h2>
+<p>তোর জন্য একটা চিঠি এসেছে</p>
+<div class="env"><span>❤️</span></div>
+<button id="btn">💌 চিঠিটা খোল</button>
+</section>
+<article id="letter">
+<h1>প্রিয় হুমু,</h1>
+<p>কেমন আছিস? আশা করি ভালো আছিস, হাসিখুশি আছিস।</p>
+<p>আমাদের কখনো সামনাসামনি দেখা হয়নি। তবু তোকে "বোন" বলতে আমার একটুও পর লাগে না। কিছু সম্পর্ক মন থেকেই তৈরি হয়ে যায়।</p>
+<p>একটা খবর দিই, আমি এখন ওয়েব ডেভেলপমেন্টের কাজ শিখছি। সবকিছু এখনো সহজ লাগে না, তবে চেষ্টা করে যাচ্ছি। ইচ্ছে আছে একদিন ভালো কিছু করবো, আর তুই বলবি, "আমার ভাই পেরেছে!"</p>
+<p>এবার তোর কথা বল। দিনকাল কেমন যাচ্ছে? বাসার সবাই কেমন আছে?</p>
+<p>আর হ্যাঁ, তোকে এক কাপ চায়ের দাওয়াত দিলাম। সময় করে আমাকে জানাস। চা খেতে খেতে অনেক গল্প হবে।</p>
+<p>আমার খারাপ সময়ে তুই যে সাপোর্ট দিয়েছিস, তার জন্য আমি সবসময় কৃতজ্ঞ থাকবো। কখনো কোনো দরকার পড়লে এই ভাইকে স্মরণ করিস।</p>
+<div class="tea">☕</div>
+<p>ভালো থাকিস, নিজের যত্ন নিস।</p>
+<p><b>ইতি,<br>তোর ভাই,<br>Saru</b></p>
+<button class="next">আরেকটা কথা আছে 🌷</button>
+</article>
+<section class="pg">
+<div class="big">🌟</div>
+<h2>তোর সাপোর্ট</h2>
+<div class="card">তোর দেওয়া সাপোর্টের জন্য আমি সবসময় কৃতজ্ঞ থাকবো।</div>
+<button class="next">তোর জন্য কিছু আছে 🤲</button>
+</section>
+<section class="pg">
+<h2>তোর জন্য দোয়া 🤲</h2>
+<div class="card">তুই সবসময় সুস্থ থাকিস</div>
+<div class="card">তোর মুখে হাসি লেগে থাকুক</div>
+<div class="card">তোর সব স্বপ্ন পূরণ হোক</div>
+<button class="next">চা খাবি? ☕</button>
+</section>
+<section class="pg">
+<div class="big">☕</div>
+<h2>চায়ের দাওয়াত</h2>
+<div class="card">এক কাপ চা, অনেকগুলো গল্প। সময় করে আমাকে জানাস।</div>
+<button class="next">শেষ কথাটা শোন 💖</button>
+</section>
+<section class="pg">
+<div class="big">💖</div>
+<h2>ভালো থাকিস, হুমু</h2>
+<div class="card">তোর ভাই, Saru</div>
+<button id="again">🔁 আবার দেখ</button>
+</section>
+</main>
+<script>
+const b=document.getElementById('btn');
+b.onclick=()=>{document.getElementById('cover').style.display='none';document.getElementById('letter').classList.add('open')};
+for(let i=0;i<55;i++){const e=document.createElement('span');e.className='star';e.textContent='✦';e.style.cssText=`left:${Math.random()*97}%;top:${Math.random()*97}%;font-size:${4+Math.random()*8}px;animation-delay:${Math.random()*2}s`;document.body.appendChild(e)}
+const pages=[document.getElementById('letter'),...document.querySelectorAll('.pg')];
+let n=0;
+document.querySelectorAll('.next').forEach(x=>x.onclick=()=>{pages[n].classList.remove('open');pages[++n].classList.add('open');scrollTo(0,0)});
+document.getElementById('again').onclick=()=>location.reload();
+</script>
+</body>
+</html>
